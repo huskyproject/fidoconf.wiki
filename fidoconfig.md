@@ -787,8 +787,8 @@ A working sample config
     areafixhelp     /home/mtt/fido/hpt/misc/areafix.hlp
     FileFixHelp     /home/mtt/fido/htick/misc/filefix.hlp
 
-    AreafixReportsAttr loc pvt k/s dir
-    FilefixReportsAttr loc pvt k/s dir
+    AreafixReportsAttr loc pvt k/s npd dir
+    FilefixReportsAttr loc pvt k/s npd dir
 
     NodeList nodelist
     DiffUpdate /home/mtt/fido/files/nodediff
@@ -2787,7 +2787,9 @@ imm
 
 cfm  
 
-Default is "pvt loc k/s".
+npd  
+
+Default is "pvt loc k/s npd".
 
 If this statement is used inside Link or LinkDefaults section, it sets attributes for this particular link. Otherwise it defines attributes used by default.
 
